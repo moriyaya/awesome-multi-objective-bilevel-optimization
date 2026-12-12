@@ -1,0 +1,23 @@
+name: Suggest a paper or correction
+description: Recommend a paper, report a publication update or share a code release.
+title: "[Paper] "
+body:
+  - type: input
+    id: paper
+    attributes:
+      label: Paper title and stable link
+      description: Include a DOI, proceedings page or arXiv URL.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What should change?
+      description: Identify the upper and lower objectives and explain the contribution or correction.
+    validations:
+      required: true
+  - type: input
+    id: code
+    attributes:
+      label: Public implementation or benchmark
+      description: If available, include evidence connecting it to the authors.
