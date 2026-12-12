@@ -12,9 +12,10 @@ Selected papers, code and benchmarks for problems where the leader, the follower
 
 **[中文导读](GUIDE.zh-CN.md)** &ensp; · &ensp; **[Latest work](#latest)** &ensp; · &ensp; **[Paper list](#papers)** &ensp; · &ensp; **[Code & benchmarks](#resources)** &ensp; · &ensp; **[CSV](papers.csv)**
 
-<img src="assets/responses.svg" width="100%" alt="Q beats D on both lower costs. Removing D reduces upper hypervolume from 81 to 44 in a four-response example.">
+<img src="assets/pareto-geometry.svg" width="100%" alt="Three different leader decisions each give the follower a set of efficient responses. Arrows connect selected responses in gold to their upper-level outcomes in blue.">
 
-*Why does the best-looking upper point disappear? [Work through the example](GUIDE.zh-CN.md#example) · [Run it in Python](examples/response_filter.py)*
+Each teal curve shows the follower’s efficient responses to one leader decision.<br>
+Follow each gold point up to see how the leader evaluates that response. [中文图解](GUIDE.zh-CN.md#geometry)
 
 </div>
 
@@ -37,7 +38,11 @@ Selected papers, code and benchmarks for problems where the leader, the follower
 
 [Gradients](#gradients) · [Response selection](#responses) · [Evolutionary search](#evolution) · [Theory](#theory) · [Benchmarks](#benchmarks) · [Applications](#applications) · [Preprints](#preprints)
 
-**Read the leader first.** M means multiple objectives and S means one. A scalar follower may still have several minimizers.
+**Which level has multiple objectives?** Read each column from the leader down to the follower. **M** means multiple objectives and **S** means a single objective.
+
+<img src="assets/objective-settings.svg" width="100%" alt="MS has multiple objectives at the upper level only. SM has multiple objectives at the lower level only. MM has multiple objectives at both levels.">
+
+The descending curves illustrate Pareto fronts. The U-shaped curves each show one minimum, though a single objective can have several minimizers.
 
 | Setting | What is being optimized? | Reading path |
 |:---|:---|:---|

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="406" viewBox="0 0 1200 406" role="img" aria-labelledby="title desc">
+<title id="title">Which level has multiple objectives?</title>
+<desc id="desc">Read each column from top to bottom. MS has multiple objectives for the leader, SM for the follower, and MM for both. A descending Pareto front represents competing objectives. A U-shaped loss illustrates one objective.</desc>
+<rect width="1200" height="406" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#203864" stroke-linecap="round" stroke-linejoin="round">
+
+<defs>
+<linearGradient id="blue-fade" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fbfcfd"/><stop offset="1" stop-color="#dae5f4"/></linearGradient>
+<linearGradient id="green-fade" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fbfefe"/><stop offset="1" stop-color="#d0eeeb"/></linearGradient>
+</defs>
+<path d="M501 17V384M831 17V384" fill="none" stroke="#dde5ec" stroke-width="1.4" />
+<text x="22" y="112" font-size="26" fill="#203864" font-weight="bold">Upper level</text>
+<text x="22" y="142" font-size="23" fill="#536a85" >Leader</text>
+<text x="22" y="301" font-size="26" fill="#108682" font-weight="bold">Lower level</text>
+<text x="22" y="331" font-size="23" fill="#536a85" >Follower</text>
+<g>
+<text x="334" y="39" font-size="38" fill="#203864" font-weight="bold" text-anchor="end">M</text><text x="338" y="39" font-size="38" fill="#108682" font-weight="bold">S</text>
+<g transform="translate(245 66)">
+<path d="M0 0V98H184" fill="none" stroke="#a1b1c1" stroke-width="1.55" />
+<path d="M12 8C31 69 83 78 173 83V0H12Z" fill="url(#blue-fade)"/>
+<g opacity=".28"><circle cx="41" cy="14" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="62" cy="24" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="55" cy="42" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="75" cy="13" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="85" cy="48" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="102" cy="30" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="112" cy="56" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="135" cy="20" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="146" cy="46" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="163" cy="62" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="169" cy="30" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="84" cy="30" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="122" cy="41" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="137" cy="58" r="3" fill="#203864" stroke="none" stroke-width="0"/></g>
+<path d="M12 8C31 69 83 78 173 83" fill="none" stroke="#203864" stroke-width="4.5" /><circle cx="12" cy="8" r="6.1" fill="white" stroke="#203864" stroke-width="3.4"/><circle cx="36.98" cy="49.12" r="6.1" fill="white" stroke="#203864" stroke-width="3.4"/><circle cx="86.59" cy="72.93" r="6.1" fill="white" stroke="#203864" stroke-width="3.4"/><circle cx="173" cy="83" r="6.1" fill="white" stroke="#203864" stroke-width="3.4"/>
+</g>
+<text x="336" y="195" font-size="24" fill="#203864" text-anchor="middle">Multiple objectives</text>
+<path d="M336 212v24m-6-6 6 6 6-6" fill="none" stroke="#8095a6" stroke-width="1.9" />
+<g transform="translate(245 255)">
+<path d="M0 0V98H184" fill="none" stroke="#a1b1c1" stroke-width="1.55" />
+<path d="M12 10Q90 156 168 10V98H12Z" fill="url(#green-fade)"/>
+<g opacity=".28"></g>
+<path d="M12 10Q90 156 168 10" fill="none" stroke="#108682" stroke-width="4.5" /><circle cx="90" cy="83" r="9.1" fill="#E9A23B" stroke="#fff" stroke-width="2.4"/>
+</g>
+<text x="336" y="384" font-size="24" fill="#108682" text-anchor="middle">Single objective</text>
+</g>
+<g>
+<text x="664" y="39" font-size="38" fill="#203864" font-weight="bold" text-anchor="end">S</text><text x="668" y="39" font-size="38" fill="#108682" font-weight="bold">M</text>
+<g transform="translate(575 66)">
+<path d="M0 0V98H184" fill="none" stroke="#a1b1c1" stroke-width="1.55" />
+<path d="M12 10Q90 156 168 10V98H12Z" fill="url(#blue-fade)"/>
+<g opacity=".28"></g>
+<path d="M12 10Q90 156 168 10" fill="none" stroke="#203864" stroke-width="4.5" /><circle cx="90" cy="83" r="9.1" fill="#E9A23B" stroke="#fff" stroke-width="2.4"/>
+</g>
+<text x="666" y="195" font-size="24" fill="#203864" text-anchor="middle">Single objective</text>
+<path d="M666 212v24m-6-6 6 6 6-6" fill="none" stroke="#8095a6" stroke-width="1.9" />
+<g transform="translate(575 255)">
+<path d="M0 0V98H184" fill="none" stroke="#a1b1c1" stroke-width="1.55" />
+<path d="M12 8C31 69 83 78 173 83V0H12Z" fill="url(#green-fade)"/>
+<g opacity=".28"><circle cx="41" cy="14" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="62" cy="24" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="55" cy="42" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="75" cy="13" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="85" cy="48" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="102" cy="30" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="112" cy="56" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="135" cy="20" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="146" cy="46" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="163" cy="62" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="169" cy="30" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="84" cy="30" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="122" cy="41" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="137" cy="58" r="3" fill="#108682" stroke="none" stroke-width="0"/></g>
+<path d="M12 8C31 69 83 78 173 83" fill="none" stroke="#108682" stroke-width="4.5" /><circle cx="12" cy="8" r="6.1" fill="white" stroke="#108682" stroke-width="3.4"/><circle cx="36.98" cy="49.12" r="6.1" fill="white" stroke="#108682" stroke-width="3.4"/><circle cx="86.59" cy="72.93" r="6.1" fill="white" stroke="#108682" stroke-width="3.4"/><circle cx="173" cy="83" r="6.1" fill="white" stroke="#108682" stroke-width="3.4"/>
+</g>
+<text x="666" y="384" font-size="24" fill="#108682" text-anchor="middle">Multiple objectives</text>
+</g>
+<g>
+<text x="994" y="39" font-size="38" fill="#203864" font-weight="bold" text-anchor="end">M</text><text x="998" y="39" font-size="38" fill="#108682" font-weight="bold">M</text>
+<g transform="translate(905 66)">
+<path d="M0 0V98H184" fill="none" stroke="#a1b1c1" stroke-width="1.55" />
+<path d="M12 8C31 69 83 78 173 83V0H12Z" fill="url(#blue-fade)"/>
+<g opacity=".28"><circle cx="41" cy="14" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="62" cy="24" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="55" cy="42" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="75" cy="13" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="85" cy="48" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="102" cy="30" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="112" cy="56" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="135" cy="20" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="146" cy="46" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="163" cy="62" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="169" cy="30" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="84" cy="30" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="122" cy="41" r="3" fill="#203864" stroke="none" stroke-width="0"/><circle cx="137" cy="58" r="3" fill="#203864" stroke="none" stroke-width="0"/></g>
+<path d="M12 8C31 69 83 78 173 83" fill="none" stroke="#203864" stroke-width="4.5" /><circle cx="12" cy="8" r="6.1" fill="white" stroke="#203864" stroke-width="3.4"/><circle cx="36.98" cy="49.12" r="6.1" fill="white" stroke="#203864" stroke-width="3.4"/><circle cx="86.59" cy="72.93" r="6.1" fill="white" stroke="#203864" stroke-width="3.4"/><circle cx="173" cy="83" r="6.1" fill="white" stroke="#203864" stroke-width="3.4"/>
+</g>
+<text x="996" y="195" font-size="24" fill="#203864" text-anchor="middle">Multiple objectives</text>
+<path d="M996 212v24m-6-6 6 6 6-6" fill="none" stroke="#8095a6" stroke-width="1.9" />
+<g transform="translate(905 255)">
+<path d="M0 0V98H184" fill="none" stroke="#a1b1c1" stroke-width="1.55" />
+<path d="M12 8C31 69 83 78 173 83V0H12Z" fill="url(#green-fade)"/>
+<g opacity=".28"><circle cx="41" cy="14" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="62" cy="24" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="55" cy="42" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="75" cy="13" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="85" cy="48" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="102" cy="30" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="112" cy="56" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="135" cy="20" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="146" cy="46" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="163" cy="62" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="169" cy="30" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="84" cy="30" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="122" cy="41" r="3" fill="#108682" stroke="none" stroke-width="0"/><circle cx="137" cy="58" r="3" fill="#108682" stroke="none" stroke-width="0"/></g>
+<path d="M12 8C31 69 83 78 173 83" fill="none" stroke="#108682" stroke-width="4.5" /><circle cx="12" cy="8" r="6.1" fill="white" stroke="#108682" stroke-width="3.4"/><circle cx="36.98" cy="49.12" r="6.1" fill="white" stroke="#108682" stroke-width="3.4"/><circle cx="86.59" cy="72.93" r="6.1" fill="white" stroke="#108682" stroke-width="3.4"/><circle cx="173" cy="83" r="6.1" fill="white" stroke="#108682" stroke-width="3.4"/>
+</g>
+<text x="996" y="384" font-size="24" fill="#108682" text-anchor="middle">Multiple objectives</text>
+</g>
+
+</g>
+</svg>

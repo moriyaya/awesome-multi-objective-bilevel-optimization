@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">From lower-level Pareto sets to upper-level objectives</title>
+<desc id="desc">Schematic for the case with multiple objectives at both levels. Three different upper decisions each induce a set of efficient lower responses. One response from each set is evaluated at the upper level.</desc>
+<rect width="1200" height="440" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#203864" stroke-linecap="round" stroke-linejoin="round">
+
+<defs>
+<linearGradient id="blue" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f2f6fb"/><stop offset="0.35" stop-color="#dde8f7"/><stop offset="0.7" stop-color="#aec3df"/><stop offset="1" stop-color="#7496c4"/></linearGradient>
+<linearGradient id="green" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#effafa"/><stop offset="0.43" stop-color="#cbecea"/><stop offset="0.8" stop-color="#86cdc7"/><stop offset="1" stop-color="#55b7b3"/></linearGradient>
+<radialGradient id="shade"><stop stop-color="#235572" stop-opacity=".12"/><stop offset="1" stop-color="#45758e" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="606" cy="210" rx="348" ry="16" fill="url(#shade)"/>
+<ellipse cx="349" cy="402" rx="122" ry="15" fill="url(#shade)"/><ellipse cx="612" cy="404" rx="121" ry="16" fill="url(#shade)"/><ellipse cx="901" cy="393" rx="126" ry="15" fill="url(#shade)"/>
+<g stroke="#203864" fill="none">
+<path d="M236 62C417 256 732 199 974 126Q1044 76 1110 24C835 143 578 11 369 17Q285 26 236 62Z" fill="url(#blue)" stroke-opacity=".43" stroke-width="1.15"/>
+<path d="M254.54 80.57Q307.12 35.26 390.06 16.85M273.93 97.52Q329.49 44.41 411.43 17.52M294.11 112.91Q352.1 53.4 433.11 18.95M315.06 126.77Q374.94 62.19 455.09 21.04M336.71 139.17Q398.03 70.75 477.36 23.7M359.02 150.16Q421.34 79.01 499.92 26.85M381.96 159.79Q444.89 86.94 522.76 30.4M405.46 168.11Q468.67 94.49 545.87 34.26M429.49 175.17Q492.67 101.63 569.25 38.36M454 181.04Q516.89 108.3 592.89 42.59M478.94 185.75Q541.33 114.46 616.78 46.88M504.27 189.36Q565.99 120.06 640.92 51.14M529.94 191.93Q590.87 125.07 665.3 55.29M555.91 193.5Q615.95 129.44 689.91 59.23M582.13 194.13Q641.25 133.13 714.75 62.88M608.54 193.86Q666.75 136.08 739.81 66.15M635.12 192.76Q692.46 138.26 765.08 68.96M661.81 190.88Q718.37 139.62 790.56 71.22M688.56 188.26Q744.47 140.11 816.24 72.84M715.33 184.96Q770.78 139.7 842.11 73.74M742.08 181.03Q797.27 138.34 868.17 73.83M768.75 176.53Q823.96 135.99 894.41 73.03M795.31 171.5Q850.84 132.59 920.82 71.25M821.7 166Q877.9 128.11 947.4 68.39M847.88 160.08Q905.14 122.5 974.14 64.38M873.8 153.79Q932.56 115.73 1001.03 59.14M899.42 147.19Q960.16 107.73 1028.07 52.56M924.69 140.32Q987.94 98.47 1055.25 44.57M949.56 133.24Q1015.88 87.91 1082.56 35.08M246.15 55.07C434.45 228.89 738.43 198.98 987.96 115.98M257 48.68C451.6 202.36 745.72 197.72 1001.84 105.92M268.55 42.83C468.45 176.41 753.87 195.22 1015.64 95.82M280.8 37.52C485 151.04 762.88 191.48 1029.36 85.68M293.75 32.75C501.25 126.25 772.75 186.5 1043 75.5M307.4 28.52C517.2 102.04 783.48 180.28 1056.56 65.28M321.75 24.83C532.85 78.41 795.07 172.82 1070.04 55.02M336.8 21.68C548.2 55.36 807.52 164.12 1083.44 44.72M352.55 19.07C563.25 32.89 820.83 154.18 1096.76 34.38" stroke-opacity=".29" stroke-width=".95"/>
+<path d="M236 62C417 256 732 199 974 126" stroke-width="5"/>
+</g>
+<g stroke="#108682" fill="none">
+<path d="M225 270C298.33 401 371.67 401 445 355Q470 319 503 269C429.67 330 356.33 232 283 227Q250 243.5 225 270Z" fill="url(#green)" stroke-opacity=".43" stroke-width="1.15"/>
+<path d="M243.33 300.07Q268.33 262.03 301.33 230.04M261.67 324.98Q286.67 279.82 319.67 236.08M280 345.02Q305 296.43 338 244.25M298.33 360.48Q323.33 311.41 356.33 253.67M316.67 371.67Q341.67 324.31 374.67 263.46M335 378.88Q360 334.69 393 272.75M353.33 382.39Q378.33 342.1 411.33 280.67M371.67 382.52Q396.67 346.09 429.67 286.33M390 379.55Q415 346.23 448 288.88M408.33 373.77Q433.33 342.05 466.33 287.42M426.67 365.49Q451.67 333.13 484.67 281.08M232.31 262.63C305.64 377.35 378.97 396 452.31 344.43M239.94 255.67C313.27 353.53 386.61 389.29 459.94 333.29M247.9 249.12C321.23 329.55 394.56 380.86 467.9 321.57M256.18 242.98C329.52 305.41 402.85 370.71 476.18 309.29M264.8 237.24C338.13 281.1 411.46 358.86 484.8 296.43M273.73 231.92C347.07 256.63 420.4 345.29 493.73 283" stroke-opacity=".29" stroke-width=".95"/>
+<path d="M225 270C298.33 401 371.67 401 445 355" stroke-width="4"/>
+</g>
+<g stroke="#108682" fill="none">
+<path d="M499 334C572.33 422 645.67 381 719 328Q744 292 777 232C703.67 299 630.33 302 557 267Q524 291.5 499 334Z" fill="url(#green)" stroke-opacity=".43" stroke-width="1.15"/>
+<path d="M517.33 353.38Q542.33 308.13 575.33 274.94M535.67 367.79Q560.67 321.36 593.67 281.21M554 377.64Q579 331.3 612 285.72M572.33 383.33Q597.33 338.07 630.33 288.37M590.67 385.28Q615.67 341.79 648.67 289.08M609 383.88Q634 342.56 667 287.75M627.33 379.54Q652.33 340.51 685.33 284.3M645.67 372.67Q670.67 335.76 703.67 278.63M664 363.67Q689 328.41 722 270.66M682.33 352.96Q707.33 318.59 740.33 260.29M700.67 340.93Q725.67 306.42 758.67 247.43M506.31 322.22C579.64 405.59 652.97 372.71 726.31 317.22M513.94 311.18C587.27 388.94 660.61 363.29 733.94 305.47M521.9 300.88C595.23 372.04 668.56 352.71 741.9 292.73M530.18 291.31C603.52 354.9 676.85 341 750.18 279.02M538.8 282.47C612.13 337.51 685.46 328.14 758.8 264.33M547.73 274.37C621.07 319.88 694.4 314.14 767.73 248.65" stroke-opacity=".29" stroke-width=".95"/>
+<path d="M499 334C572.33 422 645.67 381 719 328" stroke-width="4"/>
+</g>
+<g stroke="#108682" fill="none">
+<path d="M780 290C853.33 411 926.67 375 1000 320Q1025 277.5 1058 229C984.67 293 911.33 267 838 221Q805 256.5 780 290Z" fill="url(#green)" stroke-opacity=".43" stroke-width="1.15"/>
+<path d="M798.33 317.06Q823.33 271.52 856.33 232.04M816.67 338.06Q841.67 285.14 874.67 242.01M835 353.47Q860 297.05 893 250.66M853.33 363.78Q878.33 306.94 911.33 257.74M871.67 369.46Q896.67 314.53 929.67 263.02M890 371Q915 319.5 948 266.25M908.33 368.87Q933.33 321.55 966.33 267.19M926.67 363.56Q951.67 320.39 984.67 265.59M945 355.53Q970 315.7 1003 261.22M963.33 345.28Q988.33 307.19 1021.33 253.82M981.67 333.27Q1006.67 294.56 1039.67 243.17M787.31 280.39C860.64 385.53 933.97 368.43 1007.31 307.73M794.94 270.69C868.27 361.69 941.61 360.14 1014.94 295.22M802.9 260.92C876.23 339.49 949.56 350.14 1022.9 282.47M811.18 251.06C884.52 318.92 957.85 338.43 1031.18 269.47M819.8 241.12C893.13 299.98 966.46 325 1039.8 256.22M828.73 231.1C902.07 282.67 975.4 309.86 1048.73 242.73" stroke-opacity=".29" stroke-width=".95"/>
+<path d="M780 290C853.33 411 926.67 375 1000 320" stroke-width="4"/>
+</g>
+<path d="M299.8 352.53V134.87" fill="none" stroke="#436882" stroke-width="1.9" stroke-dasharray="5 6"/><path d="M299.8 128.87l-5 10 5-2 5 2Z" fill="#55718d"/><circle cx="299.8" cy="116.87" r="8.5" fill="#203864" stroke="#fff" stroke-width="3"/><circle cx="299.8" cy="361.53" r="11.5" fill="#fff" stroke="#bd7928" stroke-width="1.2"/><circle cx="299.8" cy="361.53" r="8.5" fill="#E9A23B" stroke="#fff" stroke-width="1"/>
+<path d="M606.8 375.21V211.91" fill="none" stroke="#436882" stroke-width="1.9" stroke-dasharray="5 6"/><path d="M606.8 205.91l-5 10 5-2 5 2Z" fill="#55718d"/><circle cx="606.8" cy="193.91" r="8.5" fill="#203864" stroke="#fff" stroke-width="3"/><circle cx="606.8" cy="384.21" r="11.5" fill="#fff" stroke="#bd7928" stroke-width="1.2"/><circle cx="606.8" cy="384.21" r="8.5" fill="#E9A23B" stroke="#fff" stroke-width="1"/>
+<path d="M923 355.85V158.79" fill="none" stroke="#436882" stroke-width="1.9" stroke-dasharray="5 6"/><path d="M923 152.79l-5 10 5-2 5 2Z" fill="#55718d"/><circle cx="923" cy="140.79" r="8.5" fill="#203864" stroke="#fff" stroke-width="3"/><circle cx="923" cy="364.85" r="11.5" fill="#fff" stroke="#bd7928" stroke-width="1.2"/><circle cx="923" cy="364.85" r="8.5" fill="#E9A23B" stroke="#fff" stroke-width="1"/>
+<text x="25" y="102" font-size="19" fill="#203864" font-weight="bold" letter-spacing="1.9">UPPER LEVEL</text>
+<text x="25" y="137" font-size="26" fill="#203864" font-weight="bold">Objectives</text>
+<text x="25" y="299" font-size="19" fill="#108682" font-weight="bold" letter-spacing="1.9">LOWER LEVEL</text>
+<text x="25" y="334" font-size="26" fill="#108682" font-weight="bold">Pareto sets</text>
+<path d="M182 126H203L242 83" fill="none" stroke="#203864" stroke-width="1.3" />
+<path d="M182 325H201L229 299" fill="none" stroke="#108682" stroke-width="1.3" />
+<path d="M939 370.85L986 386H1023" fill="none" stroke="#b77828" stroke-width="1.6" />
+<text x="1036" y="378" font-size="24" fill="#9b591f" font-weight="bold">Optimal</text>
+<text x="1036" y="406" font-size="24" fill="#9b591f" font-weight="bold">responses</text>
+
+</g>
+</svg>
