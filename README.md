@@ -4,18 +4,16 @@
 
 <!-- stats -->
 
-[![Papers](https://img.shields.io/badge/Papers-43-10776D?style=flat-square&labelColor=18354D)](#papers) [![2026](https://img.shields.io/badge/2026-11-10776D?style=flat-square&labelColor=18354D)](#papers) [![Author code](https://img.shields.io/badge/Author%20code-11-10776D?style=flat-square&labelColor=18354D)](#resources)
+**43** papers · **11** from 2026 · **11** with author code
 
 <!-- /stats -->
 
-Selected papers, code and benchmarks for problems where the leader, the follower or both face competing objectives.
+<img src="assets/bilevel-learning.webp" width="100%" alt="Hyperparameter search, a fitted classification boundary, and a Pareto front trading validation error against model size.">
 
-**[中文导读](GUIDE.zh-CN.md)** &ensp; · &ensp; **[Latest work](#latest)** &ensp; · &ensp; **[Paper list](#papers)** &ensp; · &ensp; **[Code & benchmarks](#resources)** &ensp; · &ensp; **[CSV](papers.csv)**
+*How small can a classifier be without sacrificing accuracy?*<br>
+The lower level fits a model for each hyperparameter setting. The upper level compares validation error and model size.
 
-<img src="assets/pareto-geometry.svg" width="100%" alt="Three different leader decisions each give the follower a set of efficient responses. Arrows connect selected responses in gold to their upper-level outcomes in blue.">
-
-Each teal curve shows the follower’s efficient responses to one leader decision.<br>
-Follow each gold point up to see how the leader evaluates that response. [中文图解](GUIDE.zh-CN.md#geometry)
+[中文导读](GUIDE.zh-CN.md#geometry) &ensp; · &ensp; [Latest work](#latest) &ensp; · &ensp; [Papers](#papers) &ensp; · &ensp; [Code and benchmarks](#resources) &ensp; · &ensp; [CSV](papers.csv)
 
 </div>
 
@@ -38,17 +36,13 @@ Follow each gold point up to see how the leader evaluates that response. [中文
 
 [Gradients](#gradients) · [Response selection](#responses) · [Evolutionary search](#evolution) · [Theory](#theory) · [Benchmarks](#benchmarks) · [Applications](#applications) · [Preprints](#preprints)
 
-**Which level has multiple objectives?** Read each column from the leader down to the follower. **M** means multiple objectives and **S** means a single objective.
+Read the upper level first. **M** means multiple objectives, **S** a single objective. The opening illustration shows **MS**.
 
-<img src="assets/objective-settings.svg" width="100%" alt="MS has multiple objectives at the upper level only. SM has multiple objectives at the lower level only. MM has multiple objectives at both levels.">
-
-The descending curves illustrate Pareto fronts. The U-shaped curves each show one minimum, though a single objective can have several minimizers.
-
-| Setting | What is being optimized? | Reading path |
+| Setting | A machine learning example | Reading path |
 |:---|:---|:---|
-| **MS** | Multiple upper objectives with a scalar training or response problem | [MOML](#paper-moml) → [FORUM](#paper-forum) → [WC-MHGD](#paper-wc-mhgd) |
-| **SM** | One upper criterion over an efficient set of lower decisions | [Risk models](#paper-risk) → [Merit functions](#paper-merit) → [ParetoM³](#paper-paretom3) |
-| **MM** | Trade-offs at both levels, with lower efficiency restricting upper choices | [BLEMO](#paper-blemo) → [BLMOL](#paper-blmol) → [PSP-BLEMO](#paper-psp-blemo) |
+| **MS** | Train with one loss, then compare validation error and model size. | [MOML](#paper-moml) → [FORUM](#paper-forum) → [WC-MHGD](#paper-wc-mhgd) |
+| **SM** | Train for two tasks, then apply one preference function to select an efficient model. | [Risk models](#paper-risk) → [Merit functions](#paper-merit) → [ParetoM³](#paper-paretom3) |
+| **MM** | Train for multiple tasks and compare architectures across several validation objectives. | [BLEMO](#paper-blemo) → [BLMOL](#paper-blmol) → [PSP-BLEMO](#paper-psp-blemo) |
 
 <details>
 <summary>Scope, publication status and code labels</summary>

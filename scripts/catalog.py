@@ -92,15 +92,10 @@ def block(doc, tag, value):
 
 def render(doc, rows):
     latest = max(p["year"] for p in rows)
-    badges = [
-        ("Papers", len(rows), "#papers"),
-        (latest, sum(p["year"] == latest for p in rows), "#papers"),
-        ("Author%20code", sum(p["resource"] == "Code" for p in rows), "#resources"),
-    ]
-    stats = " ".join(
-        f'[![{label.replace("%20", " ")}](https://img.shields.io/badge/{label}-{number}-10776D?style=flat-square&labelColor=18354D)]({target})'
-        for label, number, target in badges
-    )
+    recent = sum(p["year"] == latest for p in rows)
+    with_code = sum(p["resource"] == "Code" for p in rows)
+    stats = (f"**{len(rows)}** papers · **{recent}** from {latest} · "
+             f"**{with_code}** with author code")
     doc = block(doc, "stats", stats)
     items = []
     for key, label in SECTIONS.items():
