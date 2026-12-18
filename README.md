@@ -4,7 +4,7 @@
 
 <!-- stats -->
 
-[![Papers](https://img.shields.io/badge/Papers-43-10776D?style=flat-square&labelColor=18354D)](#papers) [![2026](https://img.shields.io/badge/2026-11-10776D?style=flat-square&labelColor=18354D)](#papers) [![Author code](https://img.shields.io/badge/Author%20code-11-10776D?style=flat-square&labelColor=18354D)](#resources)
+[![Papers](https://img.shields.io/badge/Papers-47-10776D?style=flat-square&labelColor=18354D)](#papers) [![2026](https://img.shields.io/badge/2026-13-10776D?style=flat-square&labelColor=18354D)](#papers) [![Author code](https://img.shields.io/badge/Author%20code-13-10776D?style=flat-square&labelColor=18354D)](#resources)
 
 <!-- /stats -->
 
@@ -23,14 +23,14 @@ Follow each gold point up to see how the leader evaluates that response. [中文
 
 ## Latest work
 
-[12 Dec 2026](CHANGELOG.md) · Reviewed on Fridays · [How papers are selected](MAINTENANCE.md)
+[18 Dec 2026](CHANGELOG.md) · Reviewed on Fridays · [How papers are selected](MAINTENANCE.md)
 
 | Question | Read first | What to look for |
 |:---|:---|:---|
 | How can a leader choose among weakly efficient responses? | [Huang, Nie & Wang](#paper-moment-sos) · JOTA, 7 Dec | Polynomial structure allows a hierarchy of relaxations. Compare the assumptions with [ParetoM³](#paper-paretom3). |
 | Can upper preferences influence which training response emerges? | [PAOS](#paper-paos) · arXiv, 29 Nov | Follow the preference signal from one Pareto subproblem into the next training step. |
-| What changes with a nonconvex follower? | [MOMEHA](#paper-momeha) · arXiv, revised 18 Nov | Check what a small stationarity residual certifies about the lower response. |
-| Can a predictor save lower evaluations? | [Offline Pareto set learning](#paper-ppsl) · PPSN 2026 | Compare offline training and online refinement costs with [PSP-BLEMO](#paper-psp-blemo). |
+| When do KKT conditions become sufficient for fractional objectives? | [Pandey et al.](#paper-fractional-kkt) · 2026 | Check the generalized convexity assumptions in Section 4, then compare the Wolfe dual with [Lara et al.](#paper-fractional-duality). |
+| Which samples should train a classifier? | [MOODS](#paper-moods) · arXiv, 2025 | Trace how the two validation F1 scores determine whether to keep a proposed training set. |
 
 <a id="papers"></a>
 
@@ -116,6 +116,8 @@ Each paper appears once. The year follows the conference or journal issue, with 
 
 | Year | Paper and approach | Resources |
 |:---:|:---|:---|
+| 2026 | <a id="paper-fractional-kkt"></a>[Nonsmooth KKT-type optimality and duality for multiobjective fractional bilevel optimization via tangential subdifferentials](https://doi.org/10.1016/j.rinam.2026.100774)<br>`MS` **Results in Applied Mathematics** · Uses tangential subdifferentials to derive KKT conditions and Wolfe duality for an optimistic leader with fractional objectives. | — |
+| 2026 | <a id="paper-fractional-duality"></a>[Optimality conditions and duality for multiobjective fractional bilevel optimization problems](https://doi.org/10.1007/s40314-026-03644-1)<br>`MS` **Computational and Applied Mathematics** · Uses directional convexificators to derive optimality conditions and a Mond–Weir dual for upper-level ratios. | —<br>[arXiv](https://arxiv.org/abs/2511.18176) |
 | 2026 | <a id="paper-charnes-cooper"></a>[Charnes-Cooper scalarization to non-smooth semivectorial bilevel optimization problems](https://doi.org/10.23952/jnva.10.2026.5.07)<br>`SM` **J. Nonlinear and Variational Analysis** · Derives necessary conditions for locally Lipschitz data using Charnes–Cooper scalarization. | — |
 | 2024 | <a id="paper-notes"></a>[Notes on the value function approach to multiobjective bilevel optimization](https://doi.org/10.1080/02331934.2024.2323107)<br>`MM` **Optimization** · Examines closedness and existence when the follower uses efficiency or weak efficiency. | —<br>[arXiv](https://arxiv.org/abs/2303.15824) |
 | 2023 | <a id="paper-frontier"></a>[Extension of the value function reformulation to multiobjective bilevel optimization](https://doi.org/10.1007/s11590-022-01948-9)<br>`MM` **Optimization Letters** · Uses a frontier mapping to generalize the scalar lower value function. | —<br>[arXiv](https://arxiv.org/abs/2111.07522) |
@@ -123,6 +125,7 @@ Each paper appears once. The year follows the conference or journal issue, with 
 | 2022 | <a id="paper-exact"></a>[A new exact method for linear bilevel problems with multiple objective functions at the lower level](https://doi.org/10.1016/j.ejor.2022.02.047)<br>`SM` **EJOR** · Searches efficient extreme points to solve an optimistic linear model exactly. | — |
 | 2020 | <a id="paper-methods"></a>[Methods for Multiobjective Bilevel Optimization](https://doi.org/10.1007/978-3-030-52119-6_15)<br>`All` **Springer · Bilevel Optimization** · Introduces scalarization and optimality conditions for vector objectives at either level. | — |
 | 2012 | <a id="paper-milp"></a>[Computing the Pareto frontier of a bi-objective bi-level linear problem using a multiobjective mixed-integer programming algorithm](https://doi.org/10.1080/02331934.2010.511674)<br>`MS` **Optimization** · Computes a bi-objective leader frontier using a mixed-integer formulation. | — |
+| 2010 | <a id="paper-eichfelder"></a>[Multiobjective bilevel optimization](https://doi.org/10.1007/s10107-008-0259-0)<br>`MM` **Mathematical Programming** · Uses adaptive scalarization to trace feasible decision pairs and approximate the optimistic front with two objectives per level. | [Code](https://github.com/GEichfelder/MOBO) |
 
 <a id="benchmarks"></a>
 
@@ -154,6 +157,7 @@ Each paper appears once. The year follows the conference or journal issue, with 
 |:---:|:---|:---|
 | 2026 | <a id="paper-paos"></a>[Closing the Pareto-Response Loop: Preference-Aware Optimistic Selection for Multi-Objective Bilevel Learning](https://arxiv.org/abs/2611.39769)<br>`MS` **arXiv** · PAOS feeds preference signals from successive upper problems back into the next training response. | — |
 | 2026 | <a id="paper-momeha"></a>[Efficient Hessian-Free Methods for Multi-Objective Bilevel Optimization with a Nonconvex Lower-Level Objective](https://arxiv.org/abs/2608.12704)<br>`MS` **arXiv** · MOMEHA uses a Moreau envelope to target lower stationarity under nonconvexity. | — |
+| 2025 | <a id="paper-moods"></a>[Sampling Imbalanced Data with Multi-objective Bilevel Optimization](https://arxiv.org/abs/2506.11315)<br>`MS` **arXiv** · MOODS selects training samples using minority-class F1 and macro F1 on validation data after fitting a classifier. | [Code](https://github.com/kkmedlin/MOODS) |
 
 <!-- /catalog -->
 
